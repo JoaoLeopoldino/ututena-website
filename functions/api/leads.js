@@ -4,6 +4,7 @@
 
 const allowedChallenges = new Set([
 	'Quero uma demonstração',
+	'Piloto de 30 dias',
 	'IA, mentor e simulações',
 	'Criação de cursos com IA',
 	'Implementar um LMS',
