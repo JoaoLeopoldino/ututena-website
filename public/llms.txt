@@ -50,6 +50,10 @@ Lema: "Aprender para ser capaz." A Ututena é construída sobre o núcleo open s
 
 Organizações com várias unidades e equipas distribuídas: construção, engenharia e indústria; petróleo, gás e energia; banca e seguros; saúde privada; empresas de formação e consultoras (white-label).
 
+Páginas por sector:
+- Banca e seguros (formação obrigatória, certificações, relatórios para auditoria): https://ututena.com/sectores/banca-seguros
+- Indústria, energia e construção (indução de segurança, qualificações, modo offline, Primavera ERP): https://ututena.com/sectores/industria-energia-construcao
+
 ## Preço
 
 Sob proposta. Implementação única + mensalidade de serviço gerido, conforme utilizadores, migração, integrações e personalizações.
@@ -62,6 +66,7 @@ Ututena is an enterprise learning and skills management platform by Utu Lab (Lua
 
 - Site: https://ututena.com/
 - English version: https://ututena.com/en/
+- Sector pages (EN): https://ututena.com/en/sectors/banking-insurance · https://ututena.com/en/sectors/industry-energy-construction
 - Pedido de demonstração: https://ututena.com/#diagnostico
 - E-mail: info@ututena.com
 - Telefone / WhatsApp: +244 972 856 085
